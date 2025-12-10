@@ -1,6 +1,7 @@
 console.log("TEST");
 
 const canvas = document.getElementById("myCanvas");
+// Permet de cibler l'écran de jeu à l'arrivée sur la page.
 canvas.focus();
 const ctx = canvas.getContext("2d");
 
@@ -8,7 +9,6 @@ const ctx = canvas.getContext("2d");
 // Variables pour le delta time
 let lastTime = 0;
 let deltaTime = 0;
-let move = 0;
 
 canvas.addEventListener("keydown", (e) => {
     
@@ -43,22 +43,6 @@ canvas.addEventListener("keyup", (e) => {
     } else if (e.key === "ArrowRight" && player.dirX === 1) {
         player.dirX = 0;
     }
-    
-    
-    // switch (e.key) {
-    //     case "ArrowUp": {
-    //         player.dirY += 1;
-    //     }
-    //     case "ArrowDown": {
-    //         player.dirY -= 1;
-    //     }
-    //     case "ArrowLeft": {
-    //         player.dirX += 1;
-    //     }
-    //     case "ArrowRight": {
-    //         player.dirX -= 1;
-    //     }
-    // }
 })
 
 const player = {
@@ -97,28 +81,11 @@ function render() {
     ctx.fillStyle = '#bbb';
     ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-    // Dessiner une grille pour visualiser le mouvement
-    // ctx.strokeStyle = 'rgba(233, 69, 96, 1)';
-    // ctx.lineWidth = 1;
-    // for (let i = 0; i < canvas.width; i += 50) {
-    //     ctx.beginPath();
-    //     ctx.moveTo(i, 0);
-    //     ctx.lineTo(i, canvas.height);
-    //     ctx.stroke();
-    // }
-
     // Dessiner le carré
-
     ctx.fillStyle = player.color;
     ctx.fillRect(player.posX, player.posY, player.size, player.size);
     ctx.strokeStyle = player.strokeColor;
     ctx.strokeRect(player.posX, player.posY, player.size, player.size)
-
-    // for (particle in particles) {
-    //     ctx.fillStyle = '#e94560';
-    //     let self = particles[particle]; 
-    //     ctx.fillRect(self.x, self.y, size, size);
-    // }
     
 }
 
