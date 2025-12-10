@@ -1,0 +1,54 @@
+body {
+    background-color: var(--primary-color-darkest);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: space-between;
+    height: 100vh;
+}
+
+.game__header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1rem;
+    margin-block-end: 1rem;
+    background-color: var(--primary-color-darkest);
+    color: var(--primary-color-lightest);
+}
+
+
+
+.game__main {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 1rem;
+    margin: 1rem;
+    gap: 1rem;
+    text-decoration: none;
+    .instructions-section {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 1rem;
+        margin: 1rem;
+        text-align: center;
+    }
+    #myCanvas {
+        display: block;
+        padding: 0;
+        margin: auto;
+        background-color: var(--balance-color-regular);
+    }
+}
+
+
+.game__footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-self: flex-end;
+    padding: 1rem;
+}

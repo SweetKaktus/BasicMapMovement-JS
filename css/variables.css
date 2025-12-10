@@ -1,0 +1,12 @@
+:root {
+    --primary-color-lightest: #0CF25D;
+    --primary-color-light: #038C3E;
+    --primary-color-regular: #02735E;
+    --primary-color-dark: #025951;
+    --primary-color-darkest: #034159;
+    
+    --balance-color-light: #eee;
+    --balance-color-regular: #bbb;
+    --balance-color-dark: #555;
+    --balance-color-darkest: #333;
+}
