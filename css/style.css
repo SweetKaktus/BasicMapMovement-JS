@@ -41,6 +41,10 @@ body {
         padding: 0;
         margin: auto;
         background-color: var(--balance-color-regular);
+        border-radius: 1rem;
+        &:focus {
+            outline: 2px solid #038C3EFF;
+        }
     }
 }
 

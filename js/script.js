@@ -83,9 +83,9 @@ function render() {
 
     // Dessiner le carré
     ctx.fillStyle = player.color;
-    ctx.fillRect(player.posX, player.posY, player.size, player.size);
+    ctx.fillRect(player.posX - player.size / 2, player.posY - player.size / 2, player.size, player.size);
     ctx.strokeStyle = player.strokeColor;
-    ctx.strokeRect(player.posX, player.posY, player.size, player.size)
+    ctx.strokeRect(player.posX - player.size / 2, player.posY - player.size / 2, player.size, player.size)
     
 }
 
